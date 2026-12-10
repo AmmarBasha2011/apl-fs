@@ -3,7 +3,7 @@
  "package": "fs",
  "version": "1.0.0",
  "title": "مكتبة fs للغة APL",
- "description": "مكتبة fs للغة APL. كلمات عربية للغة APL تلف حزمة fs.",
+ "description": "طبقة تجريد لأنظمة الملفات بأسماء عربية: إنشاء الملفات وإغلاقها.",
  "entry": "fs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
